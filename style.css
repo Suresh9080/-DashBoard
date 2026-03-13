@@ -1,0 +1,192 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f6f9;
+}
+
+.container{
+display:flex;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:220px;
+background:#3718c4;
+color:white;
+min-height:100vh;
+padding:20px;
+}
+
+.sidebar h2{
+margin-bottom:30px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+padding:10px;
+margin:10px 0;
+cursor:pointer;
+}
+
+.sidebar li:hover{
+background:#3b82f6;
+border-radius:5px;
+}
+
+/* Main */
+
+.main{
+flex:1;
+padding:20px;
+}
+
+/* Header */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.student{
+font-family: cursive;   
+font-size: 22px;
+font-weight: bold;
+text-decoration: underline;    
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.student img{
+border-radius:20%;
+border-width: 20px;
+border-bottom: 20px;
+height: 100px;
+}
+
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin-bottom:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+/* Progress */
+
+.progress{
+background:white;
+padding:20px;
+border-radius:8px;
+margin-bottom:20px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:10px;
+text-align:left;
+}
+
+/* Progress Bar */
+
+.bar{
+background:#ddd;
+height:10px;
+border-radius:10px;
+}
+
+.fill{
+height:10px;
+border-radius:10px;
+}
+
+.html{width:90%; background:#3b82f6;}
+.css{width:80%; background:#d0d315;}
+.js{width:70%; background:#f59e0b;}
+.React{width:40%; background:#e70a0a;}
+/* Deadlines */
+
+.deadlines{
+background:white;
+padding:20px;
+border-radius:8px;
+margin-bottom:20px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.deadlines ul{
+list-style:none;
+}
+
+.deadlines li{
+margin:10px 0;
+}
+
+.date{
+background:#690ab8;
+color:rgb(232, 232, 235);
+padding:5px 8px;
+border-radius:20px;
+margin-right:10px;
+}
+
+/* Profile */
+
+.profile{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.profile-card p{
+margin:8px 0;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+.sidebar{
+display:none;
+}
+
+}
+
+@media(max-width:500px){
+
+.cards{
+grid-template-columns:1fr;
+}
+
+}
